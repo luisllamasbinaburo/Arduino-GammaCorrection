@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.16)
+project(GammaSimulator LANGUAGES CXX)
+add_executable(gamma_simulator main.cpp ../../src/GammaCorrectionLib.cpp)
+target_include_directories(gamma_simulator PRIVATE ../../extras/test/support ../../src)
+target_compile_definitions(gamma_simulator PRIVATE ARDUINO=10819)
+target_compile_features(gamma_simulator PRIVATE cxx_std_11)

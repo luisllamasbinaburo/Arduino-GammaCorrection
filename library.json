@@ -1,0 +1,12 @@
+{
+  "name": "GammaCorrectionLib",
+  "version": "1.0.1",
+  "description": "8-bit LED gamma correction using an integer approximation or a flash lookup table.",
+  "keywords": ["led", "pwm", "gamma"],
+  "repository": {"type": "git", "url": "https://github.com/luisllamasbinaburo/Arduino-GammaCorrection.git"},
+  "authors": [{"name": "Luis Llamas", "maintainer": true}],
+  "license": "Apache-2.0",
+  "frameworks": "arduino",
+  "platforms": "*",
+  "headers": "GammaCorrectionLib.h"
+}

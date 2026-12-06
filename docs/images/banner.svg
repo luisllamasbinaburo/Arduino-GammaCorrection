@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="315" viewBox="0 0 1120 315" role="img" aria-labelledby="title desc">
+<title id="title">GammaCorrection</title><desc id="desc">8-bit LED brightness correction with integer arithmetic or a flash lookup table.</desc>
+<rect width="1120" height="315" rx="22" fill="#101b2c"/>
+<text x="42" y="48" fill="#69e3bf" font-family="Segoe UI,Arial,sans-serif" font-size="16">ARDUINO  /  LED BRIGHTNESS</text>
+<text x="42" y="116" fill="#f2f6fc" font-family="Segoe UI,Arial,sans-serif" font-size="53">GammaCorrection</text>
+<text x="44" y="161" fill="#b3c5db" font-family="Segoe UI,Arial,sans-serif" font-size="27">A brightness ramp that starts gently.</text>
+<rect x="44" y="198" width="1032" height="78" rx="14" fill="#1c2b40"/>
+<text x="65" y="245" fill="#f2f6fc" font-family="Segoe UI,Arial,sans-serif" font-size="28">Input 128</text>
+<text x="305" y="245" fill="#69e3bf" font-family="Segoe UI,Arial,sans-serif" font-size="28">CorrectTable8()</text>
+<text x="660" y="245" fill="#ffd38b" font-family="Segoe UI,Arial,sans-serif" font-size="28">PWM 37 / 255</text>
+<path d="M240 235h42m-9 -8 9 8-9 8M590 235h42m-9 -8 9 8-9 8" stroke="#69e3bf" stroke-width="3" fill="none"/>
+</svg>
