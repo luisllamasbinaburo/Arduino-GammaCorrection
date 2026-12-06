@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="405" viewBox="0 0 1120 405" role="img" aria-labelledby="title desc">
+<title id="title">External LED wiring</title><desc id="desc">Connect the selected PWM pin through a 330 ohm series resistor to the LED anode. Connect its cathode to ground.</desc>
+<rect width="1120" height="405" rx="22" fill="#101b2c"/>
+<text x="42" y="51" fill="#f2f6fc" font-family="Segoe UI,Arial,sans-serif" font-size="32">One external LED. One series resistor.</text>
+<text x="42" y="90" fill="#b3c5db" font-family="Segoe UI,Arial,sans-serif" font-size="21">Use the LedFade example and select a PWM-capable pin for your board.</text>
+<rect x="42" y="126" width="240" height="193" rx="16" fill="#1c2b40"/>
+<text x="65" y="170" fill="#69e3bf" font-family="Segoe UI,Arial,sans-serif" font-size="22">CONTROLLER</text>
+<text x="65" y="219" fill="#f2f6fc" font-family="Segoe UI,Arial,sans-serif" font-size="22">PWM pin</text>
+<text x="65" y="290" fill="#f2f6fc" font-family="Segoe UI,Arial,sans-serif" font-size="22">GND</text>
+<path d="M282 211H385M485 211H687M737 211H864V283H282" stroke="#69e3bf" stroke-width="4" fill="none"/>
+<rect x="385" y="197" width="100" height="28" rx="3" stroke="#ffd38b" stroke-width="3" fill="#1c2b40"/>
+<path d="M687 186L737 211L687 236ZM737 184V238M750 178l20 -20m-10 0h10v10M766 192l20 -20m-10 0h10v10" stroke="#ffd38b" stroke-width="3" fill="none"/>
+<text x="385" y="175" fill="#ffd38b" font-family="Segoe UI,Arial,sans-serif" font-size="21">330 ohm</text>
+<text x="659" y="267" fill="#b3c5db" font-family="Segoe UI,Arial,sans-serif" font-size="17">Anode (+)</text>
+<text x="794" y="267" fill="#b3c5db" font-family="Segoe UI,Arial,sans-serif" font-size="17">Cathode (-)</text>
+<text x="42" y="365" fill="#b3c5db" font-family="Segoe UI,Arial,sans-serif" font-size="22">Uno: D9    |    NodeMCU: GPIO5 (D1)    |    ESP32 Dev Module: GPIO25</text>
+</svg>

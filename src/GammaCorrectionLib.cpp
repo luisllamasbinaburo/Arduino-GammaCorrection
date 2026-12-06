@@ -1,6 +1,8 @@
 #include "GammaCorrectionLib.h"
 
-const static uint8_t PROGMEM GammeTable8[] = {
+// Store the values themselves in flash. A pointer placed in PROGMEM would
+// require a separate flash read before it could be used on AVR.
+const static uint8_t PROGMEM GammaTable8[] = {
 	0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,
 	0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  0,  1,  1,  1,  1,
 	1,  1,  1,  1,  1,  1,  1,  1,  1,  2,  2,  2,  2,  2,  2,  2,
@@ -18,15 +20,16 @@ const static uint8_t PROGMEM GammeTable8[] = {
 	177,180,182,184,186,189,191,193,196,198,200,203,205,208,210,213,
 	215,218,220,223,225,228,231,233,236,239,241,244,247,249,252,255 };
 
-const uint8_t* GammaCorrection::Table8 = GammeTable8;
-
 uint8_t GammaCorrection::Correct8(uint8_t value)
 {
-	return (((45 * ((unsigned long)value + 1) + 3488) * ((unsigned long)value + 1) - 136379) * ((unsigned long)value + 1) + 1305350) / 3722130;
+	const uint32_t x = static_cast<uint32_t>(value) + 1u;
+	// Unsigned arithmetic intentionally wraps intermediate subtractions.
+	// The final numerator fits in 32 bits for every 8-bit input.
+	return static_cast<uint8_t>((((45u * x + 3488u) * x - 136379u) * x + 1305350u) / 3722130u);
 }
 
 uint8_t GammaCorrection::CorrectTable8(uint8_t value)
 {
-	return pgm_read_byte(GammaCorrection::Table8 + value);
+	return pgm_read_byte(GammaTable8 + value);
 }
 

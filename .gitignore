@@ -1,0 +1,6 @@
+/build/
+/.local/
+/.vs/
+**/__vm/
+*.vcxproj*
+*.sln

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="360" viewBox="0 0 1120 360" role="img" aria-labelledby="title desc">
+<title id="title">PWM ramp preview</title><desc id="desc">A repeating input ramp compared with gamma-corrected PWM. Bar lengths show numerical duty cycle, not perceived screen brightness.</desc>
+<rect width="1120" height="360" rx="22" fill="#101b2c"/>
+<style>@keyframes raw{0.0000%{transform:scaleX(0.0000);}6.2500%{transform:scaleX(0.1216);}12.5000%{transform:scaleX(0.2471);}18.7500%{transform:scaleX(0.3725);}25.0000%{transform:scaleX(0.4980);}31.2500%{transform:scaleX(0.6235);}37.5000%{transform:scaleX(0.7490);}43.7500%{transform:scaleX(0.8745);}50.0000%{transform:scaleX(1.0000);}56.2500%{transform:scaleX(0.8745);}62.5000%{transform:scaleX(0.7490);}68.7500%{transform:scaleX(0.6235);}75.0000%{transform:scaleX(0.4980);}81.2500%{transform:scaleX(0.3725);}87.5000%{transform:scaleX(0.2471);}93.7500%{transform:scaleX(0.1216);}100.0000%{transform:scaleX(0.0000);}}@keyframes corrected{0.0000%{transform:scaleX(0.0000);}6.2500%{transform:scaleX(0.0039);}12.5000%{transform:scaleX(0.0196);}18.7500%{transform:scaleX(0.0627);}25.0000%{transform:scaleX(0.1412);}31.2500%{transform:scaleX(0.2667);}37.5000%{transform:scaleX(0.4471);}43.7500%{transform:scaleX(0.6863);}50.0000%{transform:scaleX(1.0000);}56.2500%{transform:scaleX(0.6863);}62.5000%{transform:scaleX(0.4471);}68.7500%{transform:scaleX(0.2667);}75.0000%{transform:scaleX(0.1412);}81.2500%{transform:scaleX(0.0627);}87.5000%{transform:scaleX(0.0196);}93.7500%{transform:scaleX(0.0039);}100.0000%{transform:scaleX(0.0000);}}.raw{animation:raw 8s linear infinite}.corrected{animation:corrected 8s linear infinite}.raw,.corrected{transform-origin:300px 0}@media(prefers-reduced-motion:reduce){.raw{animation:none;transform:scaleX(.502)}.corrected{animation:none;transform:scaleX(.1451)}}</style>
+<text x="42" y="52" fill="#f2f6fc" font-family="Segoe UI,Arial,sans-serif" font-size="32">A ramp in PWM numbers</text>
+<text x="42" y="92" fill="#b3c5db" font-family="Segoe UI,Arial,sans-serif" font-size="21">Input rises from 0 to 255, then returns to zero over eight seconds.</text>
+<text x="42" y="163" fill="#b3c5db" font-family="Segoe UI,Arial,sans-serif" font-size="24">Uncorrected</text>
+<text x="42" y="241" fill="#69e3bf" font-family="Segoe UI,Arial,sans-serif" font-size="24">Gamma table</text>
+<rect x="300" y="130" width="750" height="45" rx="8" fill="#1c2b40"/>
+<rect x="300" y="208" width="750" height="45" rx="8" fill="#1c2b40"/>
+<rect class="raw" x="300" y="130" width="750" height="45" fill="#8298af"/>
+<rect class="corrected" x="300" y="208" width="750" height="45" fill="#69e3bf"/>
+<text x="42" y="306" fill="#b3c5db" font-family="Segoe UI,Arial,sans-serif" font-size="21">Bar length = PWM duty. This is not a calibrated model of LED perception.</text>
+</svg>
